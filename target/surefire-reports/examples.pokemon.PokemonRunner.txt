@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: examples.pokemon.PokemonRunner
+-------------------------------------------------------------------------------
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 8.772 s - in examples.pokemon.PokemonRunner
